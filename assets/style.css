@@ -1,0 +1,172 @@
+@import url("https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap");
+
+* {
+  padding: 8px;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Manrope", sans-serif;
+}
+
+body {
+  background-color: hsla(0, 54%, 45%, 0.816);
+  color: #38169f;
+}
+
+a {
+  color: #38169f;
+  font-size: 20px;
+  font-weight: 300;
+  text-underline-offset: 4px solid;
+  text-decoration-thickness: 1px;
+}
+
+ul {
+  display: flex;
+}
+li {
+  list-style: none;
+  padding-left: 16px;
+}
+
+/* 
+
+NAV
+
+*/
+
+NAV {
+height: 60px;
+display: flex;
+justify-content: space-between;
+align-items: center;
+padding: 8px 24px 12px;
+background-color: hsla(0, 54%, 45%, 0.816);
+}
+
+.logo {
+  display: flex;
+  gap: 4px;
+  align-items: center;    
+}
+
+.logo {
+gap: 4px;
+align-items: center;
+}
+
+.logo_image {
+  width: 60px;
+  height: 60px;
+}
+
+.logo_text {
+  font-size: 20px;
+  font-weight: 200;
+  color: #38169f;
+}
+
+/*
+
+HEADER
+
+*/
+
+header{
+  width: 100%;
+  margin: 0 auto;
+}
+
+.row{
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  padding-right: 8px;
+}
+.row_course
+{border-left: 1px dashed #38169f;
+
+}
+
+.course
+{
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 8px 16px;
+  margin-left: 40px;
+}
+
+.course__icon
+{
+  font-size: 80px;
+}
+
+.course__text
+{
+  padding: 20px;
+}
+
+.course__selection
+{
+ font-family: "Space Mono", monospace;
+ font-weight: bold;
+color: #38169f;
+letter-spacing: 0.1px;
+}
+
+.course__title
+{
+  font-size: 44px;
+  font-weight: 600;
+  color: #38169f;
+  letter-spacing: 2px;
+}
+
+.hero{
+  border: 1.5px solid #38169f;
+  border-right: 1.5px solid #6742d5;
+  border-radius: 0 16px 16px 0;
+  padding: 40px;
+  box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.055);
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  margin-bottom: 30px;
+  margin-top: 30px;
+  display: flex;
+  align-items: center;
+  background-color: hsla(0, 54%, 45%, 0.816);
+  justify-content: space-between;
+  background-color: hsla(0, 54%, 45%, 0.816);
+
+}
+
+.hero__img--wrapper{
+ max-width: 500px; 
+}
+
+.hero_description{
+ margin-left: 60px;
+}
+
+.subheader{
+  font-size: 20px;
+  margin: 16px 0 24px 0;
+  font-weight: 400;
+  color: #38169f;
+}
+
+button{
+  background-color: #38169f;
+  width: 95%;
+  color: #fff;
+  border: none;
+  padding: 8px 16px;
+  font-size: 24px;
+  cursor: pointer;
+  border-radius: 10px;
+  font-family: "Space Mono", monospace;
+  margin: 0 auto; 
+}
